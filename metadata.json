@@ -1,0 +1,6 @@
+{
+  "name": "LocalLens - Local Discovery & Hidden Gems",
+  "description": "Discover local spots, authentic cafes, hidden gems, and curated neighborhood collections with interactive maps and rich reviews.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
